@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Peter Iliomo | Cybersecurity Analyst</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <h1>Peter Dur Iliomo</h1>
+    <p>Spécialiste en Sécurité Informatique | Analyste Cybersécurité</p>
+    <nav>
+        <ul>
+            <li><a href="#about">👤 À propos</a></li>
+            <li><a href="#skills">🛠️ Expertise</a></li>
+            <li><a href="#stack">💻 Tech & Outils</a></li>
+            <li><a href="#certificates">📜 Formations</a></li>
+            <li><a href="#projects">💼 Réalisations</a></li>
+            <li><a href="#contact">✉️ Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="about" class="card">
+    <h2>À propos</h2>
+    <p>
+        Je suis <strong>Peter Dur Iliomo</strong>, spécialiste en cybersécurité basé à Kinshasa, 
+        passionné par la protection des systèmes informatiques et la sécurité des données. 
+        Avec une expertise en <strong>analyse réseau, gestion des vulnérabilités, sécurité des bases de données</strong> 
+        et prévention des attaques, je contribue à renforcer la résilience des infrastructures IT 
+        et à anticiper les menaces émergentes. Mon approche allie rigueur technique et veille constante 
+        pour assurer un environnement sécurisé et performant.
+    </p>
+</section>
+<section id="skills" class="card">
+    <h2>Expertise</h2>
+    <ul>
+        <li>🛡️ Évaluation des vulnérabilités (OpenVAS, Nmap)</li>
+        <li>📡 Analyse du trafic réseau (Wireshark)</li>
+        <li>💻 Hardening Windows et Linux</li>
+        <li>🗄️ Sécurité des bases de données MySQL</li>
+        <li>🔑 Authentification sécurisée JWT</li>
+        <li>🚨 Surveillance et réponse aux incidents</li>
+        <li>⚡ Tests d’intrusion avec Metasploit Framework</li>
+    </ul>
+</section>
+<section id="stack" class="card">
+    <h2>Tech & Outils</h2>
+
+    <h3>🖥️ Systèmes</h3>
+    <p>🐧 Linux | 🪟 Windows Server</p>
+
+    <h3>🛠️ Outils</h3>
+    <p>📡 Wireshark | 🔍 Nmap | 🛡️ OpenVAS | ⚡ Metasploit</p>
+
+    <h3>💻 Technologies</h3>
+    <p>🗄️ MySQL | ☕ Java | 🌱 Spring Boot | 🔧 Git</p>
+</section>
+
+<section id="certificates" class="card">
+    <h2>🎓 Formations & Certifications</h2>
+    <label for="certSelect">Choisir une certification :</label>
+    <select id="certSelect">
+        <option value="">Sélectionnez</option>
+        <option value="Projects2/Google1.pdf.pdf">🛡️ Google Cybersecurity</option>
+        <option value="Projects2/Cisco_Ethical.pdf.pdf">🕵️‍♂️ Cisco Ethical Hacker</option>
+        <option value="Projects2/Gestion_projet.pdf.pdf">📊 Google Project Management</option>
+        <option value="Projects2/IT SUPPORT.pdf">💻 Google IT Support</option>
+        <option value="Projects2/Introduction.pdf">🔐 Cisco Introduction to Cybersecurity</option>
+        <option value="Projects2/IoT.pdf">🌐 Cisco Introduction à l’Internet des Objets (IoT)</option>
+        <option value="Projects2/attestation1.pdf.pdf">🎓 Attestation Licence</option>
+        <option value="Projects2/I.pdf">🎓 Attestation Master</option>
+    </select>
+</section>
+
+<section id="projects" class="card">
+    <h2>🚀 Réalisations & Projets</h2>
+    <label for="projectSelect">Choisir un projet :</label>
+    <select id="projectSelect">
+        <option value="">Sélectionnez</option>
+        <option value="projects1/Lab1.pdf">🛡️ Lab Gestion des Vulnérabilités</option>
+        <option value="projects1/Lab2.pdf">📘 Mémoire Licence</option>
+        <option value="projects1/Project.pdf">💉 Rendez-vous Médicaux Sécurisé</option>
+    </select>
+</section>
+
+<section id="cv" class="card">
+    <h2>📄 Mon CV</h2>
+    <p>Vous pouvez télécharger mon CV complet ici :</p>
+    <a href="cv.pdf.pdf" target="_blank" class="btn-cv">⬇️ Télécharger mon CV</a>
+</section>
+
+<section id="contact" class="card">
+    <h2>✉️ Contact & Réseaux</h2>
+    <ul class="socials">
+        <li>📧 Email : <a href="mailto:peteriliomo@proton.me">peteriliomo@proton.me</a></li>
+        <li>📘 Facebook : <a href="https://www.facebook.com/tonprofil" target="_blank">Peter Dur Aigle Chasseur</a></li>
+        <li>💬 WhatsApp : <a href="https://wa.me/tonnumero" target="_blank">+243 819 218 506</a></li>
+        <li>💼 LinkedIn : <a href="https://www.linkedin.com/in/tonprofil" target="_blank">Peter Iliomo</a></li>
+    </ul>
+</section>
+<footer>
+    <p>© 2026 Peter Dur Iliomo</p>
+</footer>
+
+<script>
+// ==== Certifications ====
+document.getElementById('certSelect').addEventListener('change', function() {
+    var pdf = this.value;
+    var certDiv = document.getElementById('certPreview');
+    var certImg = document.getElementById('certImage');
+    if(pdf) {
+        window.open(pdf, '_blank');
+
+        // afficher miniature (nom du PDF transformé en PNG)
+        var imgName = pdf.replace(".pdf", ".png");
+        certImg.src = imgName;
+        certDiv.style.display = "block";
+    } else {
+        certDiv.style.display = "none";
+    }
+});
+
+// ==== Projets ====
+document.getElementById('projectSelect').addEventListener('change', function() {
+    var pdf = this.value;
+    var projDiv = document.getElementById('projectPreview');
+    var projImg = document.getElementById('previewImage');
+    if(pdf) {
+        window.open(pdf, '_blank');
+
+        // afficher miniature (nom du PDF transformé en PNG)
+        var imgName = pdf.replace(".pdf", ".png");
+        projImg.src = imgName;
+        projDiv.style.display = "block";
+    } else {
+        projDiv.style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>
